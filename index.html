@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="Shaon — Portfolio / Resume website. ATS-friendly, recruiter-first layout."/>
+  <title>Shaon | Portfolio</title>
+
+  <!-- ATS-friendly: real text, no canvas/SVG tricks -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top Bar -->
+  <header class="topbar" role="banner">
+    <div class="container topbar__inner">
+      <div class="brand" aria-label="Site brand">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <div class="brand__text">
+          <strong id="nameTop">Shaon</strong>
+          <span id="roleTop" class="muted">Software Engineer</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="actions">
+        <button id="themeToggle" class="btn btn--ghost" type="button" aria-label="Toggle dark/light theme">
+          <span class="icon" aria-hidden="true">🌙</span>
+          <span class="btn__text">Theme</span>
+        </button>
+
+        <a class="btn" href="assets/CV_SHAON.pdf" download aria-label="Download Resume PDF">
+          ⬇️ Resume
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__left">
+          <h1 class="hero__title">
+            Hi, I’m <span class="accent" id="nameHero">Shaon</span> 👋
+          </h1>
+
+          <p class="hero__subtitle" id="headline">
+            I build reliable, user-focused software — clean code, measurable impact, low drama.
+          </p>
+
+          <div class="hero__meta">
+            <div class="meta-card">
+              <span class="meta-label">Location</span>
+              <span class="meta-value" id="location">Dhaka, Bangladesh</span>
+            </div>
+            <div class="meta-card">
+              <span class="meta-label">Open to</span>
+              <span class="meta-value" id="openTo">Full-time • Remote / Hybrid</span>
+            </div>
+            <div class="meta-card">
+              <span class="meta-label">Focus</span>
+              <span class="meta-value" id="focus">Web • Backend • Systems</span>
+            </div>
+          </div>
+
+          <div class="hero__cta">
+            <a class="btn" href="#projects">🎯 View Projects</a>
+            <a class="btn btn--ghost" href="#contact">📬 Contact</a>
+          </div>
+
+          <ul class="link-row" aria-label="Quick links">
+            <li><a href="mailto:shaon35-994@diu.edu.bd">shaon35-994@diu.edu.bd</a></li>
+            <li><a href="tel:+8801842469017">+880 1842-469017</a></li>
+          </ul>
+        </div>
+
+        <aside class="hero__right" aria-label="Profile">
+          <div class="profile">
+            <img
+              class="profile__img"
+              src="assets/profile.jpg"
+              alt="Shaon profile photo"
+              onerror="this.style.display='none'; document.getElementById('profileFallback').style.display='flex';"
+            />
+            <div id="profileFallback" class="profile__fallback" aria-hidden="true">
+              <span>👤</span>
+              <small>Add assets/profile.jpg</small>
+            </div>
+
+            <div class="profile__info">
+              <h2 class="profile__name" id="nameCard">Shaon</h2>
+              <p class="profile__role" id="roleCard">Software Engineer</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2>About</h2>
+          <p class="muted">Short, specific, recruiter-readable.</p>
+        </div>
+
+        <div class="card">
+          <p>
+            I’m a <strong>Software Engineer</strong> focused on building
+            <strong>scalable, maintainable web applications</strong>.
+            I value clean architecture, testing, and writing code that stays readable long after deployment.
+          </p>
+
+          <div class="two-col">
+            <div>
+              <h3 class="mini-title">Highlights</h3>
+              <ul class="bullets">
+                <li>Optimized backend APIs to reduce latency by <strong>XX%</strong></li>
+                <li>Delivered production features used by <strong>Y+</strong> users</li>
+                <li>Improved reliability via CI checks and monitoring</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="mini-title">Core Strengths</h3>
+              <ul class="bullets">
+                <li>Backend & API design (REST, auth, validation)</li>
+                <li>Frontend performance & accessibility basics</li>
+                <li>Debugging, profiling, and shipping confidently</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <h2>Skills</h2>
+          <p class="muted">ATS-friendly keywords, grouped for humans.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card">
+            <h3>Languages</h3>
+            <ul class="tags">
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>Python</li>
+              <li>Java</li>
+              <li>C/C++</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Frameworks & Tools</h3>
+            <ul class="tags">
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>Django / Flask</li>
+              <li>Git</li>
+              <li>Docker</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Databases & Cloud</h3>
+            <ul class="tags">
+              <li>PostgreSQL</li>
+              <li>MySQL</li>
+              <li>MongoDB</li>
+              <li>Redis</li>
+              <li>AWS / GCP</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2>Experience</h2>
+          <p class="muted">Action + tool + impact.</p>
+        </div>
+
+        <article class="card">
+          <h3>Software Engineer — Company Name</h3>
+          <p class="muted small">Dhaka, Bangladesh • Jan 2024 – Present</p>
+          <ul class="bullets">
+            <li>Built REST APIs with <strong>Node.js</strong>, improving response time by <strong>XX%</strong></li>
+            <li>Implemented JWT authentication and role-based access</li>
+            <li>Improved CI pipeline reducing deployment failures</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <h2>Projects</h2>
+          <p class="muted">Proof of work.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <article class="card project">
+            <h3>Project Name</h3>
+            <p class="muted">One-line description of the problem and solution.</p>
+            <ul class="bullets">
+              <li>Built with React + Node.js</li>
+              <li>Implemented authentication and filtering</li>
+              <li>Deployed using cloud services</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2>Education</h2>
+        </div>
+
+        <article class="card">
+          <h3>BSc in Computer Science</h3>
+          <p class="muted small">University Name • 2020 – 2024</p>
+          <ul class="bullets">
+            <li>Data Structures, Algorithms, DBMS, OS</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <h2>Contact</h2>
+          <p class="muted">No friction.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <article class="card">
+            <h3>Direct</h3>
+            <ul class="contact-list">
+              <li>Email: <a href="mailto:shaon35-994@diu.edu.bd">shaon35-994@diu.edu.bd</a></li>
+              <li>Phone: <a href="tel:+8801842469017">+880 1842-469017</a></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Quick message</h3>
+            <form id="contactForm">
+              <label>
+                Name
+                <input type="text" name="name" required>
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" required>
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="4" required></textarea>
+              </label>
+              <button class="btn" type="submit">Send</button>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <p class="muted small">
+        © <span id="year"></span> Shaon. Built with HTML, CSS & JS.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
